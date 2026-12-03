@@ -2,9 +2,9 @@
 import os, shutil, html
 from art import hero_scene, ICONS
 e = html.escape
-WHEN = "Late February 2027"
-WHERE = "Northern Westchester"
-VENUE = "Venue announced soon"
+WHEN = "Saturday, January 30, 2027"
+WHERE = "Performing Arts Center, SUNY Purchase"
+VENUE = "735 Anderson Hill Road, Purchase, NY 10577 · 10am to 3pm"
 TABLE = ("Exhibitor table", 400, "A 6-foot table, two chairs, and a free listing in the printed fair directory.")
 # Directory ad add-ons (draft prices - confirm). Printed directory: 5.5 x 8.5 in booklet.
 ADS = [("QUARTER", "Quarter-page ad", 75, "2.375 x 3.875 in"),
@@ -14,9 +14,8 @@ SPONSORS = [("GOLD", "Gold sponsorship", 200, "Your banner at the fair plus plac
             ("PLATINUM", "Platinum sponsorship", 400, "Placement in every family email plus the website home page.", 3)]
 DIRECTORY_PRICE = 20
 PREORDER_PRICE = 15
-AD_DEADLINE = "February 1, 2027"
+AD_DEADLINE = "January 11, 2027"
 TERMS = ["Your table is confirmed once payment clears. You'll get a receipt by email.",
-         "Bank transfer (ACH) at checkout is preferred. It keeps table prices low.",
          "Gold and Platinum are upgrades for exhibitors and are first come, first served.",
          f"Listing details and ad artwork are due {AD_DEADLINE}. We'll email you after checkout to collect them.",
          "Full refund until 30 days before the fair. If the fair is snowed out, your table moves to the snow date or you get a full refund."]
@@ -132,7 +131,6 @@ def exhibit():
 <div class="opt table-opt"><div class="opt-h"><h3>{e(TABLE[0])}</h3><span class="opt-p">${TABLE[1]}</span></div><p>{e(TABLE[2])}</p><a class="btn" data-link="pay-TABLE" href="#">Reserve a table</a></div>
 <div class="sec-h"><p class="kicker">Step 2 · optional</p><h2>Add a featured ad</h2><p>Stand out in the printed directory families take home. Each ad checks out separately. Use the same email as your table so we can match them.</p></div>
 <div class="opts">{"".join(f'<div class="opt"><div class="opt-h"><h3>{e(n)}</h3><span class="opt-p">${p}</span></div><p>{e(sz)}. Artwork due {AD_DEADLINE}.</p><a class="btn" data-link="pay-{k}" href="#">Add {e(n.split("-")[0].lower())}-page ad</a></div>' for k,n,p,sz in ADS)}</div>
-<div class="ach"><span class="ic" aria-hidden="true">ACH</span><div><h3>Pay by bank if you can</h3><p>Bank transfer keeps fees, and table prices, low.</p></div></div>
 </div></section>
 <section class="band"><div class="wrap">
 <div class="sec-h"><p class="kicker">Step 3 · optional</p><h2>Add a sponsorship</h2><p>First come, first served. Each checks out separately.</p></div>
@@ -145,7 +143,7 @@ def exhibit():
 </div></section>
 <section class="band"><div class="wrap two">
 <div><h2>Local business?</h2><p class="small-note">Pediatric practices, banks, realtors and other local businesses can sponsor the whole fair. Ask about presenting sponsorship at joe@summeropportunityfair.com.</p><a class="btn ghost" data-link="contact" href="#">Ask about sponsorship</a></div>
-<div><h2>Need an invoice?</h2><p class="small-note">Schools, districts and nonprofits can pay by check or ACH invoice. Email joe@summeropportunityfair.com.</p><a class="btn ghost" data-link="contact" href="#">Request an invoice</a></div>
+<div><h2>Need an invoice?</h2><p class="small-note">Schools, districts and nonprofits can pay by check or invoice. Email joe@summeropportunityfair.com.</p><a class="btn ghost" data-link="contact" href="#">Request an invoice</a></div>
 </div></section>
 </main>
 {footer()}"""
