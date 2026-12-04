@@ -367,3 +367,6 @@ h3 { font-family: var(--display); font-weight: 800; }
 .summary .btn { justify-content: center; }
 @media (max-width: 860px) { .order { grid-template-columns: 1fr; } .summary { position: static; } }
 .table-opt { max-width: 560px; border-color: var(--teal); }
+
+.fair-photo { aspect-ratio: 3 / 2; object-fit: cover; }
+.art-cap { margin: 10px 4px 0; font-size: .8rem; color: var(--muted, #5b6b7f); text-align: right; }
