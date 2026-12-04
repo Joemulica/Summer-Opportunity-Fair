@@ -371,3 +371,18 @@ h3 { font-family: var(--display); font-weight: 800; }
 
 .fair-photo { aspect-ratio: 3 / 2; object-fit: cover; }
 .art-cap { margin: 10px 4px 0; font-size: .8rem; color: var(--muted, #5b6b7f); text-align: right; }
+
+.facts { display: grid; gap: 4px; padding: 18px 22px; border-left: 6px solid var(--teal); border-radius: 16px; background: color-mix(in srgb, var(--teal) 8%, var(--card)); }
+.facts p { margin: 0; }
+.facts .f-date { font-family: var(--display); font-weight: 800; font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.15; color: var(--ink); }
+.facts .f-time { font-family: var(--display); font-weight: 700; font-size: clamp(1.1rem, 1.9vw, 1.35rem); color: var(--teal); }
+.facts .f-place { margin-top: 6px; font-weight: 600; font-size: clamp(1.05rem, 1.7vw, 1.2rem); }
+.facts .f-place a { color: var(--ink); text-decoration-color: var(--teal); text-underline-offset: 3px; }
+.facts .f-addr { color: var(--muted); font-size: .98rem; }
+
+.about-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 4vw, 40px); align-items: start; padding: clamp(24px, 5vw, 48px); border-radius: calc(var(--r) + 8px); background: var(--card); border: 1px solid var(--line); }
+.about-badge { display: grid; place-items: center; width: clamp(72px, 10vw, 112px); aspect-ratio: 1; border-radius: 50%; background: var(--teal); color: #fff; font-family: var(--display); font-weight: 800; font-size: clamp(1.2rem, 2.4vw, 1.8rem); letter-spacing: .04em; }
+.about-text { display: grid; gap: 12px; max-width: 64ch; }
+.about-text p:not(.kicker):not(.small-note) { font-size: 1.12rem; line-height: 1.6; }
+@media (max-width: 560px) { .about-card { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .nav a[href="index.html#about"] { display: none; } }
