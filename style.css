@@ -304,7 +304,7 @@ button.btn:disabled { cursor: default; }
   :root:not([data-theme="light"]) { --bg: #0a1527; --card: #101f37; --soft: #16294a; --ink: #eef3fa; --muted: #9fb0c8; --line: #213656; --btn: #ffffff; --btn-ink: #0b2348; --teal: #7cc3dd; color-scheme: dark; }
 }
 :root[data-theme="dark"] { --bg: #0a1527; --card: #101f37; --soft: #16294a; --ink: #eef3fa; --muted: #9fb0c8; --line: #213656; --btn: #ffffff; --btn-ink: #0b2348; --teal: #7cc3dd; color-scheme: dark; }
-.orange { --c: var(--orange); } .blue { --c: var(--blue); } .green { --c: var(--green); } .purple { --c: var(--purple); }
+.orange { --c: var(--orange); } .blue { --c: var(--blue); } .green { --c: var(--green); } .purple { --c: var(--purple); } .teal { --c: var(--teal); }
 h1 { font-weight: 900; letter-spacing: -0.03em; }
 h2 { font-weight: 800; letter-spacing: -0.02em; }
 h3 { font-family: var(--display); font-weight: 800; }
@@ -329,14 +329,15 @@ h3 { font-family: var(--display); font-weight: 800; }
 .zone { border-top: 6px solid var(--c) !important; }
 .zone h3 { color: var(--c); }
 /* categories from the logo tiles */
-.cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.cats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
 .cat { display: grid; gap: 10px; align-content: start; padding: 24px; border-radius: var(--r); background: color-mix(in srgb, var(--c) 9%, var(--card)); border: 1px solid color-mix(in srgb, var(--c) 25%, var(--line)); min-width: 0; }
 .cat img { width: 72px; height: 72px; }
 .cat h3 { color: var(--c); font-size: 1.1rem; }
 .cat p { color: var(--muted); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cat h3, :root:not([data-theme="light"]) .zone h3 { color: color-mix(in srgb, var(--c) 70%, #fff); } }
 :root[data-theme="dark"] .cat h3, :root[data-theme="dark"] .zone h3 { color: color-mix(in srgb, var(--c) 70%, #fff); }
-@media (max-width: 900px) { .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1100px) { .cats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .cats { grid-template-columns: 1fr; } }
 .talks li::before { background: var(--orange); }
 .ach { background: color-mix(in srgb, var(--blue) 10%, var(--card)); }
