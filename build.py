@@ -2,7 +2,7 @@
 import os, shutil, html
 from art import hero_scene, ICONS
 e = html.escape
-WHEN = "Saturday, January 30, 2027"
+WHEN = "Sunday, January 31, 2027"
 WHERE = "Performing Arts Center, SUNY Purchase"
 VENUE = "735 Anderson Hill Road, Purchase, NY 10577 · 10am to 3pm"
 TABLE = ("Exhibitor table", 400, "A 6-foot table, two chairs, and a free listing in the printed fair directory.")
@@ -19,15 +19,6 @@ TERMS = ["Your table is confirmed once payment clears. You'll get a receipt by e
          "Gold and Platinum are upgrades for exhibitors and are first come, first served.",
          f"Listing details and ad artwork are due {AD_DEADLINE}. We'll email you after checkout to collect them.",
          "Full refund until 30 days before the fair. If the fair is snowed out, your table moves to the snow date or you get a full refund."]
-
-# Google Analytics tag (property "Summer Opportunity Fair" under joe@summeropportunityfair.com)
-GTAG = """<!-- Google tag (Analytics) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T83582DX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>"""
 
 def head(title, desc, full=True):
     meta = f'''<title>{e(title)}</title>
@@ -52,7 +43,7 @@ def head(title, desc, full=True):
 <meta name="twitter:image" content="https://summeropportunityfair.com/og-image.png">
 <link rel="stylesheet" href="style.css">'''
     if not full: return meta
-    return f'<!doctype html>\n<html lang="en">\n<head>\n{GTAG}\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n{meta}\n</head>\n<body>'
+    return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n{meta}\n</head>\n<body>'
 
 def tail(full=True):
     return '<script src="config.js"></script>\n<script src="site.js"></script>' + ("\n</body>\n</html>\n" if full else "\n")
